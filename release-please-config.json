@@ -11,6 +11,7 @@
     "adapters/ios": {},
     "adapters/macos": {},
     "adapters/unix": {},
+    "adapters/web": {},
     "adapters/windows": {},
     "adapters/winit": {}
   }

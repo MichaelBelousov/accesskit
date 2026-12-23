@@ -8,6 +8,7 @@ members = [
     "adapters/ios",
     "adapters/macos",
     "adapters/unix",
+    "adapters/web",
     "adapters/windows",
     "adapters/winit",
     "example_common",
